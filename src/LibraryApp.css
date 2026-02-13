@@ -1,0 +1,107 @@
+.lib {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 14px;
+}
+
+.lib__header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.lib__title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.lib__search {
+  min-width: 260px;
+  flex: 1;
+  max-width: 420px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+.lib__form {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+}
+
+.lib__form input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+.lib__form button {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: none;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .lib__form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.lib__grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 720px) {
+  .lib__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.book {
+  border: 1px solid rgba(0,0,0,0.10);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.book__title {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.book__meta {
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  color: rgba(0,0,0,0.65);
+  font-size: 13px;
+}
+
+.book__remove {
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: none;
+  background: #b00020;
+  color: white;
+  cursor: pointer;
+}
+
+.lib__empty {
+  margin: 6px 0 0;
+  color: rgba(0,0,0,0.65);
+}

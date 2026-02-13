@@ -1,0 +1,88 @@
+.plist {
+  padding: 18px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.plist__title {
+  margin: 0 0 14px;
+  font-size: 22px;
+}
+
+.plist__grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  .plist__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  .plist__grid { grid-template-columns: 1fr; }
+}
+
+.pCard {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+}
+
+.pCard__imgWrap {
+  padding: 22px;
+  background: linear-gradient(180deg, rgba(230,240,255,0.65), rgba(255,255,255,0.9));
+}
+
+.pCard__imgPlaceholder {
+  height: 220px;
+  border-radius: 18px;
+  background: radial-gradient(circle at 40% 40%, rgba(0,0,0,0.08), rgba(0,0,0,0.02));
+  display: grid;
+  place-items: center;
+}
+
+.pCard__imgPlaceholder::after {
+  content: "";
+  width: 110px;
+  height: 110px;
+  border-radius: 18px;
+  background: rgba(0,0,0,0.08);
+}
+
+.pCard__body {
+  padding: 18px;
+}
+
+.pCard__name {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.pCard__price {
+  margin: 0 0 14px;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.pCard__pill {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.pCard__pill.ok {
+  background: rgba(46, 204, 113, 0.14);
+  color: #117a37;
+}
+
+.pCard__pill.bad {
+  background: rgba(231, 76, 60, 0.14);
+  color: #b00020;
+}
